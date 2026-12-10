@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a service | Sahulat</title>
+  <meta name="description" content="Book trusted home services in Pakistan with Sahulat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Sahulat home">Sahulat<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="providers.html" aria-current="page">Providers</a>
+        <a href="bookings.html">My Bookings</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section"><div class="container"><div class="form-wrap">
+      <h1>Book a service</h1>
+      <form class="form-card" action="booking-success.html" method="get">
+        <p class="hint-line"><span class="req">*</span> Required. Your browser checks every field before the form is sent.</p>
+        <div class="form-grid two">
+          <div class="field"><label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" required minlength="3" maxlength="60" pattern="[A-Za-z .'\-]{3,60}" autocomplete="name">
+            <span class="error-msg">Enter your name using 3 to 60 letters (no numbers).</span></div>
+          <div class="field"><label for="phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" required pattern="03[0-9]{2}-?[0-9]{7}" placeholder="03XX-XXXXXXX" autocomplete="tel">
+            <span class="hint">Format: 03XX-XXXXXXX</span>
+            <span class="error-msg">Enter a valid Pakistani mobile number, e.g. 0300-1234567.</span></div>
+          <div class="field full"><label for="provider">Provider <span class="req" aria-hidden="true">*</span></label>
+            <select id="provider" name="provider" required><option value="">Select a provider</option><option value="1">Ahmed Electric Works (Electrician)</option><option value="2">Bilal Plumbing Services (Plumber)</option><option value="3">Cool Breeze AC Care (AC Technician)</option><option value="4">Sparkle Home Cleaners (Home Cleaning)</option><option value="5">Usman Carpentry (Carpenter)</option><option value="6">Dr. Sana Family Clinic (General Physician)</option><option value="7">CareLab Home Sampling (Lab Tests at Home)</option><option value="8">QuickPay Bill Desk (Utility Bill Payment)</option><option value="9">TopUp Express (Mobile Top-ups)</option><option value="10">Ustad Hamza Math Tutor (Math &amp; Science Tutor)</option><option value="11">Miss Hira English Classes (English Tutor)</option><option value="12">Rizwan Painters (Painter)</option></select>
+            <span class="error-msg">Please select a provider.</span></div>
+          <div class="field"><label for="area">Your area <span class="req" aria-hidden="true">*</span></label>
+            <select id="area" name="area" required><option value="">Select your area</option><option value="Clifton">Clifton</option><option value="DHA">DHA</option><option value="Defence Phase 8">Defence Phase 8</option><option value="Gulberg">Gulberg</option><option value="Gulistan-e-Jauhar">Gulistan-e-Jauhar</option><option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option><option value="Korangi">Korangi</option><option value="Nazimabad">Nazimabad</option><option value="North Nazimabad">North Nazimabad</option><option value="PECHS">PECHS</option></select>
+            <span class="error-msg">Please select your area.</span></div>
+          <div class="field"><label for="date">Preferred date <span class="req" aria-hidden="true">*</span></label>
+            <input id="date" name="date" type="date" required min="2026-12-06" max="2027-02-04">
+            <span class="hint">Between 6 Dec 2026 and 4 Feb 2027</span>
+            <span class="error-msg">Choose a date between 6 Dec 2026 and 4 Feb 2027.</span></div>
+          <div class="field full"><label for="slot">Time slot <span class="req" aria-hidden="true">*</span></label>
+            <select id="slot" name="slot" required><option value="">Select a time slot</option>
+              <option value="morning">Morning (9:00 – 12:00)</option>
+              <option value="afternoon">Afternoon (12:00 – 16:00)</option>
+              <option value="evening">Evening (16:00 – 20:00)</option></select>
+            <span class="error-msg">Please select a time slot.</span></div>
+          <div class="field full"><label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" maxlength="300" placeholder="Anything the provider should know"></textarea>
+            <span class="hint">Up to 300 characters</span></div>
+        </div>
+        <div class="tag-row"><button class="btn" type="submit">Confirm booking</button><a class="btn btn-outline" href="providers.html">Cancel</a></div>
+      </form>
+    </div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>Sahulat</h3><p>One app for everyday services: home services, health, bills and tutoring.</p></div>
+        <div><h3>Quick links</h3><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="bookings.html">My Bookings</a></li></ul></div>
+        <div><h3>Services</h3><ul><li>Home Services</li><li>Health</li><li>Bills &amp; Top-ups</li><li>Education</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>FemHack 2026 × Sahulat demo (HTML + CSS only). All provider data is synthetic. Colours are proposed, not official Saylani brand values.</p></div>
+    </div>
+  </footer>
+</body>
+</html>

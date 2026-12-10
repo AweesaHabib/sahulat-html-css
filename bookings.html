@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Bookings | Sahulat</title>
+  <meta name="description" content="Book trusted home services in Pakistan with Sahulat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Sahulat home">Sahulat<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="providers.html">Providers</a>
+        <a href="bookings.html" aria-current="page">My Bookings</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section"><div class="container bk">
+      <span class="anchor" id="st-all"></span><span class="anchor" id="st-pending"></span><span class="anchor" id="st-confirmed"></span><span class="anchor" id="st-completed"></span><span class="anchor" id="st-cancelled"></span>
+      <div class="section-head"><h1>My Bookings</h1><p>Status chips: Pending, Confirmed, Completed and Cancelled.</p></div>
+      <p class="demo-note" role="note"><strong>Sample data.</strong> Saving your own bookings needs JavaScript (localStorage) or a server. This HTML + CSS-only version shows example bookings to demonstrate the screen.</p>
+      <nav class="tabs" aria-label="Filter by status"><a class="tab" href="#st-all">All</a><a class="tab" href="#st-pending">Pending</a><a class="tab" href="#st-confirmed">Confirmed</a><a class="tab" href="#st-completed">Completed</a><a class="tab" href="#st-cancelled">Cancelled</a></nav>
+      <div class="booking-list">
+        <article class="booking-card st-pending">
+          <div class="booking-head"><div><h3>Ahmed Electric Works</h3><div class="provider-service">Electrician</div></div><span class="chip chip-pending">Pending</span></div>
+          <ul class="booking-details">
+            <li><strong>Date:</strong> Tue, 8 Dec 2026</li><li><strong>Slot:</strong> Morning (9:00 – 12:00)</li><li><strong>Area:</strong> Gulshan-e-Iqbal</li>
+            <li><strong>Phone:</strong> 0300-1234567</li><li><strong>Notes:</strong> Fan not working in the bedroom.</li><li class="booking-ref">Ref: SH-4F2A1C</li>
+          </ul>
+        </article>
+        <article class="booking-card st-confirmed">
+          <div class="booking-head"><div><h3>Cool Breeze AC Care</h3><div class="provider-service">AC Technician</div></div><span class="chip chip-confirmed">Confirmed</span></div>
+          <ul class="booking-details">
+            <li><strong>Date:</strong> Thu, 10 Dec 2026</li><li><strong>Slot:</strong> Afternoon (12:00 – 16:00)</li><li><strong>Area:</strong> PECHS</li>
+            <li><strong>Phone:</strong> 0321-7654321</li><li><strong>Notes:</strong> Gas refill for two split units.</li><li class="booking-ref">Ref: SH-9B7D30</li>
+          </ul>
+        </article>
+        <article class="booking-card st-completed">
+          <div class="booking-head"><div><h3>Sparkle Home Cleaners</h3><div class="provider-service">Home Cleaning</div></div><span class="chip chip-completed">Completed</span></div>
+          <ul class="booking-details">
+            <li><strong>Date:</strong> Fri, 27 Nov 2026</li><li><strong>Slot:</strong> Evening (16:00 – 20:00)</li><li><strong>Area:</strong> Clifton</li>
+            <li><strong>Phone:</strong> 0333-1112223</li><li class="booking-ref">Ref: SH-1C88E5</li>
+          </ul>
+        </article>
+        <article class="booking-card st-cancelled">
+          <div class="booking-head"><div><h3>Bilal Plumbing Services</h3><div class="provider-service">Plumber</div></div><span class="chip chip-cancelled">Cancelled</span></div>
+          <ul class="booking-details">
+            <li><strong>Date:</strong> Sat, 5 Dec 2026</li><li><strong>Slot:</strong> Morning (9:00 – 12:00)</li><li><strong>Area:</strong> DHA</li>
+            <li><strong>Phone:</strong> 0345-9998887</li><li><strong>Notes:</strong> Kitchen tap leaking.</li><li class="booking-ref">Ref: SH-72AA09</li>
+          </ul>
+        </article>
+        <article class="booking-card st-pending">
+          <div class="booking-head"><div><h3>Dr. Sana Family Clinic</h3><div class="provider-service">General Physician</div></div><span class="chip chip-pending">Pending</span></div>
+          <ul class="booking-details">
+            <li><strong>Date:</strong> Mon, 14 Dec 2026</li><li><strong>Slot:</strong> Afternoon (12:00 – 16:00)</li><li><strong>Area:</strong> North Nazimabad</li>
+            <li><strong>Phone:</strong> 0301-5550101</li><li><strong>Notes:</strong> Follow-up visit.</li><li class="booking-ref">Ref: SH-D05E64</li>
+          </ul>
+        </article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>Sahulat</h3><p>One app for everyday services: home services, health, bills and tutoring.</p></div>
+        <div><h3>Quick links</h3><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="bookings.html">My Bookings</a></li></ul></div>
+        <div><h3>Services</h3><ul><li>Home Services</li><li>Health</li><li>Bills &amp; Top-ups</li><li>Education</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>FemHack 2026 × Sahulat demo (HTML + CSS only). All provider data is synthetic. Colours are proposed, not official Saylani brand values.</p></div>
+    </div>
+  </footer>
+</body>
+</html>
